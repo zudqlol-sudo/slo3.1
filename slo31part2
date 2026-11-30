@@ -1,0 +1,24 @@
+#include <stdio.h>
+#include <string.h>
+void concatenate(char a[],char b[])
+{
+    int i,j;
+    i=strlen(a);
+    for(j=0;b[j]!='\0';j++)
+    {
+        a[i]=b[j];
+        i++;
+    }
+    a[i]='\0';
+}
+int main()
+{
+    char a[200],b[100];
+    printf("Enter first string: ");
+    scanf("%99s",a);
+    printf("Enter second string: ");
+    scanf("%99s",b);
+    concatenate(a,b);
+    printf("Combined string = %s",a);
+    return 0;
+}
