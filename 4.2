@@ -9,7 +9,7 @@ int main()
     scanf("%d",&n);
     if(n<=0)
         return 1;
-    marks=malloc(n*sizeof(int));
+    marks=calloc(n,sizeof(int));  // calloc initializes all the marks to zero
     if(marks==NULL)
         return 1;
     printf("Enter marks:\n");
